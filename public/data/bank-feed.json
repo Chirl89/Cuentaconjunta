@@ -1,5 +1,5 @@
 {
-  "lastSyncAt": "2026-11-30T17:52:41.598Z",
+  "lastSyncAt": "2026-12-01T08:11:14.681Z",
   "accounts": [
     {
       "id": "acc_bankinter",
@@ -7,8 +7,8 @@
       "accountName": "Cuenta Bankinter",
       "ibanMask": "ES9301280082940100030803",
       "ownership": "USER_A",
-      "balance": 20771.04,
-      "lastUpdated": "2026-11-30T17:52:41.598Z"
+      "balance": 19211.73,
+      "lastUpdated": "2026-12-01T08:11:14.681Z"
     },
     {
       "id": "acc_revolut_personal",
@@ -17,7 +17,7 @@
       "ibanMask": "ES2215830001129041111567",
       "ownership": "USER_A",
       "balance": 34.42,
-      "lastUpdated": "2026-11-30T17:52:41.598Z"
+      "lastUpdated": "2026-12-01T08:11:14.681Z"
     },
     {
       "id": "acc_revolut_conjunta",
@@ -26,10 +26,27 @@
       "ibanMask": "ES0715830001109142458796",
       "ownership": "JOINT",
       "balance": 1.21,
-      "lastUpdated": "2026-11-30T17:52:41.598Z"
+      "lastUpdated": "2026-12-01T08:11:14.681Z"
     }
   ],
   "transactions": [
+    {
+      "id": "eb_2026-12-01.0",
+      "merchant": "Recibo TESTA RESIDENCIAL SOCIM",
+      "amount": 1559.31,
+      "date": "1 Dic",
+      "monthKey": "2026-12",
+      "category": "Hogar & Luz",
+      "categoryColor": "#0EA5E9",
+      "accountLabel": "Bankinter (ES9301280082940100030803)",
+      "status": "pending",
+      "payer": "memberA",
+      "split": "50/50",
+      "isManual": false,
+      "bankMovementId": "2026-12-01.0",
+      "currency": "EUR",
+      "isCredit": false
+    },
     {
       "id": "eb_2026-11-30.0",
       "merchant": "Recibo VISA CLASICA",
