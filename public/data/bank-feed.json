@@ -1,5 +1,5 @@
 {
-  "lastSyncAt": "2026-12-27T12:23:55.463Z",
+  "lastSyncAt": "2026-12-27T21:43:26.845Z",
   "accounts": [
     {
       "id": "acc_bankinter",
@@ -8,7 +8,7 @@
       "ibanMask": "ES9301280082940100030803",
       "ownership": "USER_A",
       "balance": 12546.57,
-      "lastUpdated": "2026-12-27T12:23:55.463Z"
+      "lastUpdated": "2026-12-27T21:43:26.845Z"
     },
     {
       "id": "acc_revolut_personal",
@@ -17,7 +17,7 @@
       "ibanMask": "ES2215830001129041111567",
       "ownership": "USER_A",
       "balance": 12546.57,
-      "lastUpdated": "2026-12-27T12:23:55.463Z"
+      "lastUpdated": "2026-12-27T21:43:26.845Z"
     },
     {
       "id": "acc_revolut_conjunta",
@@ -26,7 +26,7 @@
       "ibanMask": "ES0715830001109142458796",
       "ownership": "JOINT",
       "balance": 12546.57,
-      "lastUpdated": "2026-12-27T12:23:55.463Z"
+      "lastUpdated": "2026-12-27T21:43:26.845Z"
     }
   ],
   "transactions": [
